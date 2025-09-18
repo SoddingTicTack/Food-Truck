@@ -1,0 +1,45 @@
+.borders {
+    -fx-border-color: black;
+    -fx-border-width: 1;
+    -fx-border-style: solid;
+}
+
+.hboxBG {
+    -fx-background-color: black;
+}
+
+.customerLBC {
+    -fx-background-color: yellow;
+}
+
+.customerRBC {
+    -fx-background-color: coral;
+}
+
+.leftButtons {
+    -fx-background-color: lightyellow;
+    -fx-border-radius: 15;
+    -fx-border-width: 2;
+    -fx-border-color: lightsalmon;
+    -fx-background-radius: 15;
+    -fx-transition: background-color 0.2s ease;
+}
+
+.leftButtons:pressed {
+    -fx-background-color: orange;
+    -fx-border-color: lightsalmon;
+}
+
+.rightButton {
+    -fx-background-color: lightsalmon;
+    -fx-border-radius: 15;
+    -fx-border-width: 2;
+    -fx-border-color: brown;
+    -fx-background-radius: 15;
+    -fx-transition: background-color 0.2s ease;
+}
+
+.rightButton:pressed {
+    -fx-background-color: peru;
+    -fx-border-color: brown;
+}
